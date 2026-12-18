@@ -11,7 +11,7 @@
   <p> </p>
   -->
   
-  ![3 dark](https://github-readme-stats-d71y.vercel.app/api/top-langs?username=beratdm&layout=compact&langs_count=14&theme=dark#gh-dark-mode-only)
+  ![3 dark](https://github-readme-stats-d71y.vercel.app/api/top-langs?username=beratdm&exclude_repo=github-readme-stats-old&layout=compact&langs_count=14&theme=dark#gh-dark-mode-only)
   <div align="center">
     <img src="https://pub-55a8605bd8ee494ab002c0bb70e15fed.r2.dev/github/background221.gif" width="280px">
   </div>
